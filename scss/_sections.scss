@@ -1,0 +1,342 @@
+@use 'variables' as *;
+
+/* 1-RASM: HERO */
+.hero {
+  margin-bottom: 40px;
+
+  &__banner {
+    position: relative;
+    width: 100%;
+    min-height: 430px;
+    border-radius: $radius-card;
+    background-image: url(../images/heroimg1.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 48px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    overflow: hidden;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(16, 48, 84, 0.55) 0%, rgba(16, 48, 84, 0.1) 60%);
+      z-index: 1;
+    }
+  }
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    max-width: 560px;
+    color: $color-white;
+  }
+
+  &__title {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 24px;
+  }
+
+  &__text {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.45;
+    max-width: 470px;
+  }
+
+  &__dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  &__dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #d9d9d9;
+
+    &--active {
+      background-color: $color-primary;
+    }
+  }
+}
+
+.hero-widget {
+  position: relative;
+  z-index: 2;
+  width: 215px;
+  background-color: $color-white;
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+  &__toggle {
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 11px;
+    color: $color-text-light;
+    cursor: pointer;
+    margin-bottom: 14px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: $color-text-dark;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+
+  &__weather {
+    border-top: 1px solid #eeeeee;
+    padding-top: 12px;
+  }
+
+  &__date {
+    display: block;
+    font-size: 10px;
+    color: $color-text-light;
+    margin-bottom: 6px;
+  }
+
+  &__temp {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: $color-text-gray;
+  }
+}
+
+/* 1-RASM PASTKI QISMI: ABOUT (1160 x 366) */
+.about {
+  margin-bottom: 64px;
+
+  &__title {
+    margin-bottom: 28px;
+  }
+
+  &__banner {
+    position: relative;
+    width: 100%;
+    height: 366px;
+    border-radius: $radius-card;
+    background-image: url(../images/heroimg2.svg);
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 55%;
+      height: 100%;
+      background-color: $color-primary;
+      clip-path: polygon(0 0, 76% 0, 100% 100%, 0% 100%);
+      z-index: 1;
+    }
+  }
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    max-width: 490px;
+    padding-left: 48px;
+    color: $color-white;
+  }
+
+  &__text {
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.45;
+  }
+}
+
+/* 2-RASM: OFFERS (gap: 39px) */
+.offers {
+  margin-bottom: 64px;
+  display: flex;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $gap-cards; // 39px
+  }
+}
+
+
+
+.offer-card {
+  height: 406px;
+  border-radius: $radius-card;
+  overflow: hidden;
+
+  &--bg {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-image: url(../images/img2x.svg);
+    padding: 36px 38px;
+    color: $color-white;
+    display: flex;
+    flex-direction: column;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(18, 52, 92, 0.45);
+      z-index: 1;
+    }
+  }
+
+  &__title {
+    position: relative;
+    z-index: 2;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 20px;
+  }
+
+  &__text {
+    position: relative;
+    z-index: 2;
+    font-size: 16px;
+    line-height: 1.4;
+    max-width: 410px;
+  }
+
+  &--image {
+    display: block;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.poster__grid{
+    display: flex;
+    gap: 39px;
+    margin-bottom: 30px;
+}
+
+.news {
+  margin-bottom: 64px;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 39px;
+  }
+
+  &__card {
+    position: relative;
+    height: 406px;
+    padding: 32px;
+    border-radius: 24px;
+    overflow: hidden;
+    background-color: #8c9bae;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-decoration: none;
+    display: flex;
+    align-items: flex-start;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16, 48, 84, 0.55) 0%, rgba(16, 48, 84, 0.15) 100%);
+      z-index: 1;
+    }
+
+    &--first {
+      background-image: url("../images/bg.svg");
+    }
+
+    &--second {
+      background-image: url("../images/snow.png");
+    }
+  }
+
+  &__title {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    max-width: 430px;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #ffffff;
+  }
+}
+
+  .media-grid__title {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    max-width: 430px;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #ffffff;
+  }
+
+
+/* 4-RASM YUQORISI: SOCIALS */
+.socials {
+  padding: 20px 0 64px;
+
+  &__container {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  &__link {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: $color-primary;
+    color: $color-white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+
+    &:hover {
+      background-color: $color-primary-hover;
+    }
+  }
+}

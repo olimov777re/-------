@@ -1,0 +1,60 @@
+@use 'variables' as *;
+
+.header {
+  padding: 18px 0 24px;
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    flex-shrink: 0;
+    max-width: 210px;
+  }
+
+  &__right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+  }
+
+  &__top {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 13px;
+    color: $color-text-light;
+  }
+
+  &__route,
+  &__phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}
+
+.nav {
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+  }
+
+  &__link {
+    font-size: 15px;
+    font-weight: 500;
+    color: $color-text-dark;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}

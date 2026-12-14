@@ -1,0 +1,17 @@
+$font-main: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+$color-primary: #0095e5;
+$color-primary-hover: #007ec2;
+$color-text-dark: #1d1d1f;
+$color-text-gray: #6e6e73;
+$color-text-light: #999999;
+$color-white: #ffffff;
+$color-footer-bg: #dcdcdc;
+
+$container-content: 1160px;
+$container-padding: 20px;
+$container-total: $container-content + ($container-padding * 2); // 1200px
+
+$gap-cards: 39px;
+$radius-card: 24px;
+$radius-btn: 8px;

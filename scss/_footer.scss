@@ -1,0 +1,79 @@
+@use 'variables' as *;
+
+.footer {
+  background-color: $color-footer-bg;
+  padding: 40px 0 64px;
+  color: #4a4a4a;
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 42px;
+  }
+
+  &__logo {
+    max-width: 210px;
+  }
+
+  &__contacts-top {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 14px;
+  }
+
+  &__route:hover,
+  &__phone:hover {
+    color: $color-primary;
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  &__link {
+    font-size: 15px;
+    color: #4a4a4a;
+
+    &--bold {
+      color: $color-text-dark;
+      font-weight: 500;
+    }
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+
+  &__heading {
+    font-size: 15px;
+    font-weight: 700;
+    color: #4a4a4a;
+    margin-bottom: 14px;
+  }
+
+  &__schedule {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  &__info--address {
+    max-width: 205px;
+  }
+
+  &__address {
+    font-size: 11px;
+    line-height: 1.45;
+    color: #5c5c5c;
+  }
+}

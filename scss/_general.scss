@@ -75,3 +75,86 @@ img {
     }
   }
 }
+
+@media (max-width: 576px) {
+    .home-page {
+
+        .footer {
+            margin-top: 0;
+            padding: 30px 0 40px;
+
+            > .container {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 20px 15px;
+            }
+
+            &__top,
+            &__bottom {
+                display: contents;
+            }
+
+            &__logo {
+                grid-column: 1;
+                grid-row: 1;
+                max-width: 150px;
+            }
+
+            &__contacts-top {
+                grid-column: 1;
+                grid-row: 2;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+                font-size: 12px;
+            }
+
+            &__info {
+                grid-column: 2;
+                grid-row: 1;
+            }
+
+            &__info--address {
+                grid-column: 2;
+                grid-row: 2;
+                max-width: 100%;
+            }
+
+            &__list {
+                gap: 8px;
+                min-width: 0;
+            }
+
+            &__list li {
+                margin-bottom: 0;
+            }
+
+            &__list a,
+            &__link {
+                font-size: 12px;
+            }
+
+            &__heading {
+                font-size: 13px;
+                margin-bottom: 8px;
+            }
+
+            &__schedule {
+                font-size: 11px;
+                margin-bottom: 6px;
+            }
+
+            &__address {
+                font-size: 11px;
+                line-height: 1.4;
+            }
+
+            &__phone,
+            &__address,
+            &__link {
+                overflow-wrap: anywhere;
+            }
+        }
+    }
+}

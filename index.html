@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/main.css">
 </head>
-<body>
+<body class="home-page">
 
   <!-- HEADER -->
   <header class="header">
@@ -18,6 +18,13 @@
       <a href="#" class="logo header__logo">
         <img src="./images/Group 5729.png" alt="ЦАО Евразия" class="logo__img">
       </a>
+      <button class="mobile-menu" type="button"
+    aria-label="Меню" aria-expanded="false"
+    onclick="this.setAttribute('aria-expanded', this.closest('.header').classList.toggle('is-open'))">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
 
       <div class="header__right">
         <div class="header__top">

@@ -40,6 +40,7 @@
     margin: 0;
     font-size: 16px;
     line-height: 1.45;
+    padding: 0, 0, 50, 0;
   }
 }
 
@@ -432,5 +433,487 @@
 @media (max-width: 600px) {
   .footer__grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    max-width: 576px;
+    padding: 0 25px;
+  }
+
+  .trassy-page {
+    padding-bottom: 36px;
+
+    .section-title {
+      font-size: 23px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #009fe3;
+      margin: 0 0 14px;
+    }
+  }
+
+  /* 1. HERO + O'NG YON WIDGET */
+  .trassy-hero {
+    margin-bottom: 24px;
+    position: relative;
+
+    &__inner {
+      min-height: 360px;
+      padding: 20px 66px 20px 18px;
+      border-radius: 22px;
+      align-items: flex-start;
+    }
+
+    &__content {
+      max-width: 240px;
+    }
+
+    &__title {
+      margin: 0 0 12px;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    &__text {
+      font-size: 13px;
+      line-height: 1.35;
+    }
+  }
+
+  /* 2. TRASSALAR RO'YXATI */
+  .trassy-overview {
+    margin-bottom: 28px;
+
+    &__grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  }
+
+  .trassy-list {
+    &__heading {
+      margin: 0 0 14px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #009fe3;
+    }
+  }
+
+  .trassy-row {
+    grid-template-columns: 34px 72px 1fr 78px;
+    gap: 8px;
+    margin-bottom: 10px;
+
+    &__badge {
+      width: 32px;
+      height: 36px;
+      font-size: 13px;
+
+      &--yellow,
+      &--blue {
+        width: 32px;
+        height: 32px;
+      }
+
+      &--gold {
+        width: 32px;
+        height: 16px;
+      }
+    }
+
+    &__type,
+    &__length {
+      height: 38px;
+      padding: 0 8px;
+      font-size: 12px;
+      border-radius: 8px;
+    }
+
+    &__type--wide {
+      grid-column: 2 / 4;
+      width: 100%;
+      line-height: 1.2;
+      white-space: normal;
+      text-align: center;
+    }
+
+    &__status {
+      width: 100%;
+      height: 38px;
+      padding: 0 8px;
+      font-size: 13px;
+      border-radius: 8px;
+    }
+  }
+
+  /* 3. SXEMA + SLОЖНОСТЬ */
+  .trassy-map-box {
+    margin-bottom: 18px;
+
+    &__img {
+      width: 100%;
+      border-radius: 18px;
+      display: block;
+      object-fit: cover;
+    }
+  }
+
+  .difficulty {
+    &__title {
+      margin: 0 0 12px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #009fe3;
+    }
+
+    &__grid {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    &__img {
+      height: 52px;
+      border-radius: 10px;
+    }
+  }
+
+  /* 4. ОБОЗНАЧЕНИЯ НА СХЕМЕ + OPEN/CLOSE/◆ */
+  .trassy-legend {
+    margin-bottom: 28px;
+
+    &__grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    &__img {
+      border-radius: 18px;
+    }
+
+    &__actions {
+      display: none;
+    }
+  }
+
+  .status-note {
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 14px;
+
+    .trassy-row__status {
+      width: 112px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
+    .trassy-row__badge--yellow {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    &__text {
+      font-size: 12px;
+      line-height: 1.35;
+      color: #4a4a4a;
+    }
+  }
+
+  /* 5. TRASSALAR TAVSIFI */
+  .trassy-descriptions {
+    margin-bottom: 24px;
+  }
+
+  .trassy-desc {
+    margin-bottom: 20px;
+
+    &__title {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 800;
+      color: #009fe3;
+    }
+
+    &__text {
+      padding-left: 0;
+      font-size: 12px;
+      line-height: 1.42;
+      color: #4a4a4a;
+    }
+  }
+
+  /* 6. PASTKI SXEMA + TYUBING / XODBA */
+  .trassy-extra {
+    margin-bottom: 24px;
+
+    &__grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    &__img {
+      border-radius: 18px;
+    }
+  }
+
+  /* 7. GALEREYA */
+  .trassy-gallery {
+    margin-bottom: 24px;
+
+    &__grid {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 4px;
+    }
+
+    &__item {
+      flex: 0 0 82%;
+      height: 210px;
+      border-radius: 18px;
+      scroll-snap-align: center;
+    }
+  }
+
+  /* 8. ПОДЪЕМНИКИ */
+  .lifts {
+    margin-bottom: 24px;
+
+    &__banner {
+      min-height: 250px;
+      padding: 20px;
+      border-radius: 22px;
+      align-items: flex-start;
+    }
+
+    &__text {
+      font-size: 14px;
+      line-height: 1.4;
+    }
+  }
+
+  /* 9. ПРАВИЛА */
+  .rules {
+    margin-bottom: 16px;
+  }
+
+  /* 10. SOCIALS */
+  .socials {
+    padding: 16px 0 12px;
+
+    &__container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    &__link {
+      width: 36px;
+      height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    &__icon {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+  }
+
+  /* 11. FOOTER */
+  .footer {
+    margin-top: 20px;
+    padding: 28px 0 32px;
+    background-color: #d9d9d9;
+
+    &__top {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    &__logo {
+      max-width: 150px;
+      display: inline-block;
+
+      .logo__img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+    }
+
+    &__contacts-top {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    &__route,
+    &__phone {
+      font-size: 13px;
+      color: #4f4f4f;
+      text-decoration: none;
+    }
+
+    &__bottom {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px 14px;
+    }
+
+    &__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    &__link {
+      font-size: 12px;
+      color: #4a4a4a;
+      text-decoration: none;
+
+      &--bold {
+        font-weight: 700;
+      }
+    }
+
+    &__info {
+      grid-column: 1 / -1;
+    }
+
+    &__heading {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #4a4a4a;
+    }
+
+    &__schedule,
+    &__address {
+      margin: 0 0 4px;
+      font-size: 11px;
+      line-height: 1.35;
+      color: #666666;
+    }
+  }
+}
+@media (max-width: 576px) {
+  .trassy-hero {
+    margin-bottom: 24px;
+    padding: 0;
+
+    .container {
+      padding: 0 25px;
+    }
+
+    &__inner {
+      width: 100%;
+      min-height: 360px;
+      padding: 24px 70px 28px 20px;
+      border-radius: 22px;
+      display: flex;
+      align-items: flex-end;
+      position: relative;
+      overflow: hidden;
+      background-size: cover;
+      background-position: 65% center;
+    }
+
+    &__content {
+      max-width: 240px;
+      position: relative;
+      z-index: 2;
+    }
+
+    &__title {
+      margin: 0 0 12px;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+
+    &__text {
+      margin: 0;
+      padding-bottom: 4px;
+      font-size: 13px;
+      line-height: 1.35;
+      color: #ffffff;
+    }
+  }
+}
+@media (max-width: 576px) {
+  .trassy-hero {
+    margin-bottom: 24px;
+    padding: 0 25px;
+
+    &__inner {
+      width: 100%;
+      min-height: 360px;
+      padding: 24px 76px 28px 20px;
+      border-radius: 22px;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      overflow: visible; // oq widget chetdan biroz chiqib turishi uchun
+      background-image:
+        linear-gradient(90deg, rgba(16, 48, 84, 0.72) 0%, rgba(16, 48, 84, 0.25) 65%, rgba(16, 48, 84, 0.1) 100%),
+        url("../images/pg2bg.jpg");
+      background-size: cover;
+      background-position: 65% center;
+      background-repeat: no-repeat;
+    }
+
+    &__content {
+      position: relative;
+      z-index: 2;
+      max-width: 235px;
+    }
+
+    &__title {
+      margin: 0 0 12px;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+
+    &__text {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.35;
+      color: #ffffff;
+    }
+
+    .hero-widget {
+      position: absolute;
+      top: 26px;
+      right: -12px; // Figmadagidek o'ng chetdan biroz chiqib turadi
+      z-index: 3;
+      width: 56px;
+      padding: 12px 6px;
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
   }
 }

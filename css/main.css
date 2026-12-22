@@ -1,3 +1,4 @@
+
 @charset "UTF-8";
 .footer {
   background-color: #dcdcdc;
@@ -1201,12 +1202,23 @@ img {
   font-size: 40px;
   font-weight: 800;
   line-height: 1.15;
+  font-family: Inter;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 24px;
+  line-height: 130%;
+  letter-spacing: -4%;
 }
 .trassy-hero__text {
   margin: 0;
   font-size: 16px;
   line-height: 1.45;
-  padding: 0, 0, 50, 0;
+  font-family: Inter;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -4%;
+  font-weight: 500;
 }
 
 /* Trassalar va sxema */

@@ -1,0 +1,149 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.hero {
+  position: relative;
+  border: 3px solid $blue;
+  border-radius: $radius;
+  overflow: hidden;
+  height: 420px;
+  color: $white;
+
+  &__bg { position: absolute; inset: 0; @include cover-img; }
+
+  &__text {
+    position: absolute;
+    left: 48px;
+    top: 56px;
+    max-width: 470px;
+
+    h1 { font-size: 36px; margin-bottom: 20px; }
+    p { font-size: 15px; line-height: 1.35; max-width: 340px; }
+  }
+
+  @include down($bp-md) {
+    height: 360px;
+    &__text { left: 24px; top: 32px; h1 { font-size: 26px; } }
+  }
+}
+
+.hero-widget {
+  position: absolute;
+  right: 28px;
+  top: 32px;
+  width: 220px;
+  padding: 16px 18px;
+  background: $widget-bg;
+  border-radius: $radius-sm;
+  color: $text;
+  font-size: 12px;
+
+  h2 { font-size: 10px; font-weight: 400; color: $muted; margin-bottom: 12px; }
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-block: 9px;
+    border-bottom: 1px solid #e0e0e0;
+    font-weight: 600;
+    font-size: 11px;
+  }
+
+  img { width: 16px; height: 16px; }
+
+  @include down($bp-md) { display: none; }
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+
+  button {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #d0d0d0;
+
+    &.is-active { background: $blue; }
+  }
+}
+
+// 2-sahifa hero (1306 × 443)
+.hero--plain {
+  border: 0;
+  height: 443px;
+
+  .hero__bg.img-placeholder { background: #94a3b8; }
+  .hero__text { top: auto; bottom: 90px; left: 48px; max-width: 520px; }
+  .hero__text h1 { font-size: 36px; margin-bottom: 16px; }
+  .hero__text p { font-size: 15px; font-weight: 500; max-width: 300px; }
+
+  @include down($bp-md) {
+    height: 380px;
+    .hero__text { left: 24px; bottom: 40px; h1 { font-size: 26px; } }
+  }
+}
+
+// Oq vertikal vidjet
+.hero-widget--white {
+  background: $white;
+  width: 250px;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 36px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .12);
+
+  li { font-size: 12px; font-weight: 500; }
+  li:last-child { border-bottom: 0; font-size: 10px; color: $muted; }
+}
+
+// 3-sahifa hero (1160 × 393)
+.hero--tours {
+  border: 0;
+  height: 393px;
+
+  .hero__bg.img-placeholder { background: $placeholder-dark; }
+
+  // pastki-chap tomonda matn o'qilishi uchun qorong'i gradient
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(35deg, rgba(0, 0, 0, .6) 0%, rgba(0, 0, 0, 0) 55%);
+    pointer-events: none;
+  }
+
+  .hero__text { z-index: 1; top: auto; bottom: 36px; left: 40px; max-width: 360px; }
+  .hero__text h1 { font-size: 34px; margin: 0; }
+
+  .hero-widget { z-index: 2; top: 24px; transform: none; }
+
+  @include down($bp-md) {
+    height: 340px;
+    .hero__text { left: 24px; bottom: 24px; h1 { font-size: 26px; } }
+  }
+}
+
+// Vidjet ichidagi sana va harorat
+.hero-widget .hero-widget__weather {
+  display: block;
+  padding-top: 10px;
+  border-bottom: 0;
+  font-size: 9px;
+  font-weight: 400;
+  color: $muted;
+
+  span { display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 10px; color: $text; }
+}
+
+// 4-sahifa hero: sarlavha + qisqa matn
+.hero--business .hero__text {
+  max-width: 680px;
+
+  h1 { margin-bottom: 12px; }
+  p { font-size: 15px; max-width: 400px; line-height: 1.4; }
+}

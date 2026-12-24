@@ -1,0 +1,125 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// 2 ustunli kartochkalar to'ri: (1160 - 40) / 2 = 560px
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+
+  @include down($bp-md) { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+
+// Rasm ustiga matn qo'yilgan kartochka (560 × 561)
+.offer {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 561px;
+  padding: 36px 32px 32px;
+  border-radius: $radius;
+  overflow: hidden;
+  color: $white;
+
+  // Orqa fon rasm joyi
+  > .img-placeholder {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background: $placeholder-dark;
+  }
+
+  // Matn o'qilishi uchun yengil qoplama
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(180deg, rgba(10, 30, 70, .55), rgba(10, 30, 70, .15) 65%, rgba(10, 30, 70, .35));
+  }
+
+  h3 { font-size: 30px; font-weight: 800; line-height: 1.1; max-width: 420px; }
+
+  &__lead { margin-top: 18px; font-size: 15px; font-weight: 700; text-transform: uppercase; line-height: 1.35; max-width: 340px; }
+  &__sub { margin-top: 10px; font-size: 14px; max-width: 340px; }
+  &__big { margin-top: 14px; font-size: 56px; font-weight: 800; line-height: 1; text-transform: uppercase; }
+  &__note { margin-top: 14px; font-size: 10px; max-width: 300px; }
+
+  &__price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 14px;
+    font-size: 15px;
+
+    b { font-size: 56px; font-weight: 800; line-height: 1; }
+  }
+
+  .btn {
+    align-self: center;
+    margin-top: auto;
+    width: 170px;
+    height: 34px;
+    border-radius: 6px;
+    font-size: 11px;
+  }
+
+  // Tur kartochkasi: chapda davr, o'ngda nimalar kiradi
+  &--tour {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: repeat(5, auto) 1fr;
+    align-content: start;
+    column-gap: 20px;
+
+    > :not(.img-placeholder) { grid-column: 1 / -1; }
+    .btn { grid-row: 6; align-self: end; justify-self: center; }
+
+    .tour__kind { margin-top: 18px; font-size: 12px; font-weight: 700; }
+    .tour__note { margin-top: 14px; font-size: 11px; font-weight: 500; }
+
+    .tour__period {
+      grid-column: 1;
+      grid-row: 4;
+      margin-top: 22px;
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1.7;
+    }
+
+    .tour__incl {
+      grid-column: 2;
+      grid-row: 4 / span 2;
+      margin-top: 22px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1.55;
+      list-style: disc inside;
+    }
+
+    .tour__nights {
+      grid-column: 1;
+      grid-row: 5;
+      margin-top: 12px;
+      font-size: 12px;
+      font-weight: 600;
+
+      b { margin-left: 4px; font-size: 56px; font-weight: 800; line-height: 1; }
+      b:first-child { margin-left: 0; }
+    }
+  }
+
+  // Tarif kartochkasidagi ikki ustun (Местный)
+  &__cols {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    margin-top: 16px;
+    font-size: 12px;
+
+    strong { display: block; font-size: 13px; font-weight: 800; text-transform: uppercase; }
+  }
+}

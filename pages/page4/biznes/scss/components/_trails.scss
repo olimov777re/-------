@@ -1,0 +1,100 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.trails {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  > h3 { font-size: 16px; color: $blue; }
+}
+
+.trail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.trail {
+  display: grid;
+  grid-template-columns: 52px 130px 1fr 150px;
+  gap: 14px;
+  align-items: center;
+  height: 50px;
+  font-size: 14px;
+  color: $text-gray;
+
+  // Qalqon shaklidagi raqam
+  &__badge {
+    @include flex-center;
+    width: 44px;
+    height: 50px;
+    background: $green;
+    color: $white;
+    font-size: 20px;
+    font-weight: 700;
+    clip-path: polygon(0 0, 100% 0, 100% 72%, 50% 100%, 0 72%);
+    padding-bottom: 6px;
+  }
+
+  &__badge--closed { background: $gray; }
+  &__badge--yellow { background: $yellow; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); padding: 0; }
+  &__badge--blue { background: $blue; }
+
+  &__tag,
+  &__len {
+    @include flex-center;
+    height: 100%;
+    border: 1px solid $text-gray;
+    border-radius: 8px;
+    background: $white;
+  }
+
+  &__tag--wide { grid-column: span 2; }
+
+  &__status {
+    @include flex-center;
+    height: 100%;
+    border-radius: 8px;
+    background: $blue;
+    color: $white;
+    font-weight: 600;
+
+    &.is-close { background: $gray; }
+  }
+
+  @include down($bp-sm) {
+    grid-template-columns: 40px 90px 1fr 80px;
+    gap: 8px;
+    font-size: 12px;
+  }
+}
+
+// ---- Обозначения на схеме ----
+.legend h3 { font-size: 16px; color: $blue; margin-bottom: 14px; text-decoration: underline; }
+
+.legend__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px 12px;
+  padding: 24px;
+  background: $blue;
+  border-radius: $radius;
+  color: $white;
+  font-size: 11px;
+  line-height: 1.2;
+
+  li { display: flex; align-items: center; gap: 8px; }
+
+  // IKONKA PLACEHOLDER: 20×20
+  li::before {
+    content: "";
+    flex: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, .9);
+  }
+
+  @include down($bp-sm) { grid-template-columns: repeat(2, 1fr); }
+}

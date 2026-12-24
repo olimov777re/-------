@@ -1,0 +1,36 @@
+// ===== Ranglar =====
+$blue: #0093dd;
+$blue-dark: #007bbd;
+$text: #1c1c1c;
+$text-gray: #535050;
+$text-dark: #444343;
+$muted: #6b6b6b;
+$white: #fff;
+$footer-bg: #d9d9d9;
+$widget-bg: #f4f4f4;
+$green: #95c12b;
+$gray: #adabab;
+$yellow: #f5a800;
+$purple: #7b61ff;
+$red: #e53935;
+$placeholder: #e5e7eb;
+$placeholder-text: #6b7280;
+$placeholder-dark: #94a3b8; // matn ustiga qo'yiladigan rasm placeholder
+
+// ===== Tipografiya =====
+$font: "Inter", sans-serif;
+
+// ===== O'lchamlar =====
+$container: 1200px;
+$container-medium: 1200px; // 1160px kontent + 2*20px padding
+$container-wide: 1346px; // 1306px kontent + 2*20px padding
+$container-footer: 1306px;
+$radius: 20px;
+$radius-sm: 12px;
+$gap: 24px;
+
+// ===== Breakpoint'lar =====
+$bp-xl: 1280px;
+$bp-lg: 1024px;
+$bp-md: 768px;
+$bp-sm: 480px;

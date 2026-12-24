@@ -1,0 +1,13 @@
+@use "../abstracts/variables" as *;
+
+.container {
+  width: 100%;
+  max-width: $container;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+main > section { margin-top: 48px; }
+
+.container--wide { max-width: $container-wide; }
+.container--medium { max-width: $container-medium; }

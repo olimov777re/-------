@@ -1,0 +1,554 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>О курорте — Евразия</title>
+
+  <link rel="shortcut icon" href="../images/fav.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body class="home-page resort-body">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__container">
+
+      <a href="../index.html" class="logo header__logo">
+        <img src="../images/Group 5729.png"
+             alt="ЦАО Евразия" class="logo__img">
+      </a>
+
+      <button class="mobile-menu" type="button"
+              aria-label="Меню"
+              aria-expanded="false"
+              onclick="this.setAttribute('aria-expanded', this.closest('.header').classList.toggle('is-open'))">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__right">
+
+        <div class="header__top">
+          <a href="#" class="header__route">Схема проезда</a>
+
+          <a href="tel:+79227288288" class="header__phone">
+            <span class="header__icon">📞</span> +79227288288
+          </a>
+
+          <a href="tel:+73513790979" class="header__phone">
+            <span class="header__icon">📞</span> +73513790979
+          </a>
+        </div>
+
+        <nav class="nav header__nav">
+          <ul class="nav__list">
+
+            <li class="nav__item">
+              <a href="./about.html" class="nav__link">Курорт</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#" class="nav__link">Проживание</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#" class="nav__link">Услуги и тарифы</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#" class="nav__link">Афиша</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="./page4/main.html" class="nav__link">Для бизнеса</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#" class="nav__link">Купить онлайн</a>
+            </li>
+
+          </ul>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+
+  <main class="resort-page">
+
+    <!-- HERO -->
+    <section class="resort-hero">
+      <div class="container">
+
+        <div class="resort-hero__banner">
+
+          <div class="resort-hero__content">
+
+            <h1 class="resort-hero__title">
+              О курорте
+            </h1>
+
+            <p class="resort-hero__text">
+              Мы рады приветствовать любителей активного
+              отдыха в горнолыжном курорте "Евразия",
+              в одном из наиболее динамично развивающихся
+              горнолыжных центров Южного Урала.
+            </p>
+
+          </div>
+
+
+          <!-- HERO WIDGET -->
+          <aside class="resort-widget">
+
+            <button class="resort-widget__toggle"
+                    type="button"
+                    aria-expanded="true"
+                    onclick="
+                      const collapsed = this.closest('.resort-widget').classList.toggle('is-collapsed');
+                      this.setAttribute('aria-expanded', !collapsed);
+                      this.textContent = collapsed ? '‹' : '› Свернуть';
+                    ">
+              › Свернуть
+            </button>
+
+            <nav aria-label="Быстрые ссылки">
+
+              <ul class="resort-widget__list">
+
+                <li>
+                  <a href="#" class="resort-widget__link"
+                     aria-label="Веб-камеры">
+                    <img src="../images/camera.png" alt="">
+                    <span>Веб-камеры</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="./trassy.html" class="resort-widget__link"
+                     aria-label="Канатные дороги">
+                    <img src="../images/kanat.png" alt="">
+                    <span>Канатные дороги</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="resort-widget__link"
+                     aria-label="Билеты">
+                    <img src="../images/ticket.png" alt="">
+                    <span>Билеты</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="resort-widget__link"
+                     aria-label="Карта">
+                    <img src="../images/nav.png" alt="">
+                    <span>Карта</span>
+                  </a>
+                </li>
+
+              </ul>
+
+            </nav>
+
+            <div class="resort-widget__weather">
+
+              <p class="resort-widget__date">
+                Сегодня<span>, sunday 15 января</span>
+              </p>
+
+              <div class="resort-widget__temp">
+                <img src="../images/sun.png" alt="Солнечно">
+                <span>-10</span>
+              </div>
+
+            </div>
+
+          </aside>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="resort-gallery" aria-label="Инфраструктура курорта">
+      <div class="container">
+
+        <div class="resort-gallery__track">
+
+          <figure class="resort-gallery__item resort-gallery__item--extra">
+            <img src="../images/snowcar.jpg"
+                 alt="Горнолыжный курорт">
+          </figure>
+
+          <figure class="resort-gallery__item">
+            <img src="../images/snowcar.jpg"
+                 alt="Снегоуплотнительная машина">
+          </figure>
+
+          <figure class="resort-gallery__item">
+            <img src="../images/kanat1.jpg"
+                 alt="Канатная дорога">
+          </figure>
+
+          <figure class="resort-gallery__item resort-gallery__item--extra">
+            <img src="../images/kanatsnow.png"
+                 alt="Катание на сноуборде">
+          </figure>
+
+        </div>
+
+        <div class="resort-gallery__dots">
+
+          <button type="button"
+                  class="resort-gallery__dot"
+                  aria-label="Слайд 1"
+                  aria-pressed="false"></button>
+
+          <button type="button"
+                  class="resort-gallery__dot resort-gallery__dot--active"
+                  aria-label="Слайд 2"
+                  aria-pressed="true"></button>
+
+          <button type="button"
+                  class="resort-gallery__dot"
+                  aria-label="Слайд 3"
+                  aria-pressed="false"></button>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- INFORMATION BANNER -->
+    <section class="resort-info">
+      <div class="container">
+
+        <h2 class="resort-info__title">
+          Ежегодно центр расширяет инфраструктуру,
+          применяет современное оборудование и технологии,
+          предоставляет новые услуги.
+        </h2>
+
+        <article class="resort-info__banner">
+
+
+          <p class="resort-info__text">
+            Всесезонный центр спорта и отдыха - находится
+            в рекреационной зоне на границе с заповедниками
+            «Таганай» и «Зюраткуль» всего в 30 минутах
+            езды от Златоуста, и в 1,5 часах от Челябинска.
+            Комплекс работает 12 месяцев в году, предоставляя
+            уникальные возможности для массовых занятий
+            спортом и современного отдыха на природе.
+          </p>
+
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- RESORT DESCRIPTION -->
+    <section class="resort-description" aria-label="Описание курорта">
+      <div class="container">
+
+        <div class="resort-description__grid">
+
+          <figure class="resort-description__figure">
+            <img src="../images/kanatsnow.png"
+                 alt="Сноубордист на фоне канатной дороги"
+                 class="resort-description__image">
+          </figure>
+
+          <article class="resort-description__content">
+
+            <p class="resort-description__text">
+              Горнолыжный центр «Евразия» предлагает условия
+              для активного отдыха и занятий спортом круглый год.
+              Уральская природа, чистый воздух и современные
+              технологии составляют гармоничный союз, создавая
+              каждый раз новые ощущения от отдыха.
+              Проведение семинаров, тренингов, конференций –
+              рано или поздно у каждой развивающейся современной
+              компании возникает необходимость в организации
+              таких мероприятий. И сразу встает вопрос
+              определения подходящего помещения,
+              сочетающего достойный уровень и приемлемые цены.
+            </p>
+
+            <p class="resort-description__text">
+              ЦАО «Евразия» рад предложить клиентам все условия
+              для проведения деловых встреч. Отличное комфортное
+              помещение, зал вместимостью до 250 человек,
+              современное оборудование и разумные цены отличают
+              нас от большинства предложений на рынке.
+              Кроме того, в «Евразии» вас ждет несколько вариантов
+              питания: от ресторанного угощения до обедов
+              в режиме фаст-фуд. К услугам гостей также новая
+              гостиница на 140 мест (70 уютных двухместных номеров).
+              Выезд в «Евразию» – это отличный способ обеспечить
+              высокий уровень любого мероприятия, порадовать
+              партнеров и сотрудников достойной организацией,
+              а, главное – отвлечься от городской суеты
+              и сосредоточиться на теме деловой встречи.
+            </p>
+
+          </article>
+
+        </div>
+
+        <h2 class="resort-description__email">
+          Ждем ваши запросы<br>
+          на электронный ящик
+          <a href="mailto:mail@euroasia.su" target="_blank">mail@euroasia.su</a>
+        </h2>
+
+      </div>
+    </section>
+
+
+    <!-- SOCIALS -->
+    <section class="socials" aria-label="Социальные сети">
+
+      <nav class="container socials__container">
+
+        <a href="https://vk.ru/" class="socials__link" target="_blank" aria-label="VKontakte">
+          <img src="../images/Group 26.png"
+               alt="VKontakte" class="socials__icon">
+        </a>
+
+        <a href="https://youtube.com" class="socials__link" target="_blank" aria-label="YouTube">
+          <img src="../images/Group 25.png"
+               alt="YouTube" class="socials__icon">
+        </a>
+
+        <a href="https://dzen.ru/?utm_referrer=www.google.com" target="_blank" class="socials__link" aria-label="Dzen">
+          <img src="../images/Group 24.png"
+               alt="Dzen" class="socials__icon">
+        </a>
+
+      </nav>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__top">
+
+        <a href="../index.html" class="logo footer__logo">
+          <img src="../images/Group 5729.png"
+               alt="ЦАО Евразия" class="logo__img">
+        </a>
+
+        <div class="footer__contacts-top">
+
+          <a href="#" class="footer__route">Схема проезда</a>
+
+          <a href="tel:+79227288288" class="footer__phone">
+            📞 +79227288288
+          </a>
+
+          <a href="tel:+73513790979" class="footer__phone">
+            📞 +73513790979
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="footer__bottom">
+
+        <ul class="footer__list">
+
+          <li class="footer__item">
+            <a href="#" class="footer__link footer__link--bold">Услуги</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="./trassy.html" class="footer__link footer__link--bold">Трассы</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link footer__link--bold">Кафе</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link footer__link--bold">Гостиница</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="./about.html" class="footer__link footer__link--bold">О комплексе</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer__list">
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Новости</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Тарифы</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Прокат</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="./turdiscount.html" class="footer__link">Акции и туры</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Цены на услуги</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Схема проезда</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer__list">
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Туры</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Проживание</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Забронировать номер</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Детям</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Акции</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Веб-камеры</a>
+          </li>
+
+        </ul>
+
+
+        <div class="footer__info">
+
+          <h4 class="footer__heading">Режим работы:</h4>
+
+          <p class="footer__schedule">Пн-пт: 10.00-21.00</p>
+          <p class="footer__schedule">Сб-вс 9.00-21.00</p>
+
+        </div>
+
+
+        <div class="footer__info footer__info--address">
+
+          <h4 class="footer__heading">Контакты</h4>
+
+          <p class="footer__address">
+            Всесезонный центр спорта и отдыха - находится
+            в рекреационной зоне на границе с заповедниками
+            «Таганай» и «Зюраткуль» всего в 30 минутах езды
+            от Златоуста, и в 1,5 часах от Челябинска.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- MOBILE GALLERY -->
+  <script>
+    const track = document.querySelector('.resort-gallery__track');
+    const slides = document.querySelectorAll('.resort-gallery__item');
+    const dots = document.querySelectorAll('.resort-gallery__dot');
+
+    const mobile = window.matchMedia('(max-width: 576px)');
+
+    function slidePosition(index) {
+      return slides[index].offsetLeft - slides[0].offsetLeft;
+    }
+
+    function updateDots(index) {
+      dots.forEach((dot, i) => {
+        dot.classList.toggle(
+          'resort-gallery__dot--active',
+          i === index
+        );
+
+        dot.setAttribute('aria-pressed', i === index);
+      });
+    }
+
+    function showSlide(index, smooth = true) {
+      if (!mobile.matches) return;
+
+      track.scrollTo({
+        left: slidePosition(index),
+        behavior: smooth ? 'smooth' : 'instant'
+      });
+
+      updateDots(index);
+    }
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => showSlide(i));
+    });
+
+    track.addEventListener('scroll', () => {
+      if (!mobile.matches) return;
+
+      let nearest = 0;
+
+      dots.forEach((dot, i) => {
+        if (
+          Math.abs(track.scrollLeft - slidePosition(i)) <
+          Math.abs(track.scrollLeft - slidePosition(nearest))
+        ) {
+          nearest = i;
+        }
+      });
+
+      updateDots(nearest);
+    }, { passive: true });
+
+    window.addEventListener('load', () => showSlide(1, false));
+
+    mobile.addEventListener('change', () => {
+      showSlide(1, false);
+    });
+  </script>
+
+</body>
+</html>

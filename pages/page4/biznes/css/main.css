@@ -299,7 +299,8 @@ main > section {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   display: block;
 }
 .hero__text {
@@ -519,7 +520,8 @@ main > section {
 .card__img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   display: block;
   transition: transform 0.4s;
 }
@@ -612,7 +614,8 @@ main > section {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   display: block;
 }
 
@@ -673,7 +676,8 @@ main > section {
 }
 
 .img-placeholder--logo > img {
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 
 .trails {
@@ -971,7 +975,8 @@ main > section {
   grid-template-columns: minmax(0, 1fr) auto;
   grid-template-rows: repeat(5, auto) 1fr;
   align-content: start;
-  column-gap: 20px;
+  -moz-column-gap: 20px;
+       column-gap: 20px;
 }
 .offer--tour > :not(.img-placeholder) {
   grid-column: 1/-1;
@@ -1070,7 +1075,8 @@ main > section {
   top: 0;
   width: 70%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .about__box::before {
   content: "";
@@ -1452,7 +1458,8 @@ main > section {
   scrollbar-width: none;
   overscroll-behavior-x: contain;
   cursor: grab;
-  user-select: none;
+  -moz-user-select: none;
+       user-select: none;
   -webkit-user-select: none;
 }
 .gallery.is-dragging {
@@ -1493,6 +1500,4 @@ main > section {
 
 .discount {
   margin-block: 56px 32px;
-}
-
-/*# sourceMappingURL=main.css.map */
+}/*# sourceMappingURL=main.css.map */

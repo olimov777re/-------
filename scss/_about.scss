@@ -1,0 +1,831 @@
+
+/* ==========================
+   RESORT PAGE - DESKTOP
+========================== */
+
+.resort-body {
+  font-family: 'Inter', sans-serif;
+
+  .header .mobile-menu {
+    display: none;
+  }
+}
+
+.resort-page {
+  width: 100%;
+  min-width: 0;
+
+  .container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+}
+
+
+/* ==========================
+   HERO
+========================== */
+
+.resort-hero {
+  margin-bottom: 32px;
+
+  &__banner {
+    position: relative;
+    width: 100%;
+    min-height: 393px;
+    padding: 40px;
+    border-radius: 28px;
+
+    display: flex;
+    align-items: flex-end;
+
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(18, 34, 47, 0.55) 0%,
+        rgba(18, 34, 47, 0.15) 55%,
+        transparent 100%
+      ),
+      url("../images/asosiy1.jpg");
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    max-width: 480px;
+    width: calc(100% - 220px);
+    color: #ffffff;
+  }
+
+  &__title {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 25px;
+  }
+
+  &__text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+}
+
+
+/* ==========================
+   HERO WIDGET
+========================== */
+
+.resort-widget {
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  transform: translateY(-50%);
+  z-index: 2;
+
+  width: 215px;
+  padding: 12px 16px;
+
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+
+  &__toggle {
+    display: block;
+    background: none;
+    padding: 0;
+    border: none;
+    color: #999999;
+    font-family: inherit;
+    font-size: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 12px;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    font-size: 13px;
+    font-weight: 400;
+    color: #4a4a4a;
+
+    img {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      object-fit: contain;
+    }
+
+    &:hover {
+      color: #0099d4;
+    }
+  }
+
+  &__weather {
+    padding-top: 10px;
+    border-top: 1px solid #eeeeee;
+  }
+
+  &__date {
+    font-size: 9px;
+    line-height: 1.4;
+    color: #777777;
+    margin-bottom: 10px;
+  }
+
+  &__temp {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 11px;
+    color: #777777;
+
+    img {
+      width: 26px;
+      height: 26px;
+      object-fit: contain;
+    }
+
+    span {
+      min-width: 26px;
+      text-align: center;
+    }
+  }
+
+  &.is-collapsed {
+    width: 60px;
+
+    .resort-widget__link span,
+    .resort-widget__date span {
+      display: none;
+    }
+
+    .resort-widget__list,
+    .resort-widget__temp {
+      align-items: center;
+    }
+  }
+}
+
+
+/* ==========================
+   GALLERY
+========================== */
+
+.resort-gallery {
+  margin-bottom: 64px;
+
+  &__track {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+  }
+
+  &__item {
+    width: 100%;
+    height: 280px;
+    border-radius: 24px;
+    overflow: hidden;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    &--extra {
+      display: none;
+    }
+  }
+
+  &__dots {
+    display: none;
+  }
+}
+
+
+/* ==========================
+   INFORMATION BANNER
+========================== */
+
+.resort-info {
+  margin-bottom: 64px;
+
+  &__title {
+    max-width: 850px;
+    margin-bottom: 52px;
+
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #0099d4;
+  }
+
+  &__banner {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  width: 100%;
+  min-height: 230px;
+  padding: 35px 50px;
+  border-radius: 28px;
+
+  background-color: #0099d0;
+  background-image: url("../images/tog`.png");
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 36% auto;
+
+  overflow: hidden;
+}
+
+  &__illustration {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 36%;
+    height: 100%;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: left bottom;
+    }
+  }
+
+  &__text {
+    position: relative;
+    z-index: 1;
+
+    width: 64%;
+    max-width: 680px;
+
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+}
+
+
+/* ==========================
+   DESCRIPTION
+========================== */
+
+.resort-description {
+  margin-bottom: 54px;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 40px;
+  }
+
+  &__figure {
+    width: 100%;
+    min-width: 0;
+  }
+
+  &__image {
+    width: 100%;
+    height: 650px;
+
+    display: block;
+    border-radius: 28px;
+
+    object-fit: cover;
+    object-position: center;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  &__text {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #4a4a4a;
+  }
+
+  &__email {
+    margin-top: 48px;
+
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #0099d4;
+    overflow-wrap: anywhere;
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+
+      &:hover {
+        color: #007ec2;
+      }
+    }
+  }
+}
+
+
+/* ==========================
+   SOCIALS
+========================== */
+
+.resort-page .socials {
+  padding: 20px 0 20px;
+
+  &__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__link {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+  }
+
+  &__icon {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+
+/* ==========================
+   TABLET VERSION
+========================== */
+
+@media (min-width: 577px) and (max-width: 992px) {
+
+  .resort-hero {
+
+    &__banner {
+      padding: 30px;
+    }
+
+    &__title {
+      font-size: 34px;
+    }
+
+    &__text {
+      font-size: 15px;
+    }
+  }
+
+  .resort-gallery {
+
+    &__track {
+      gap: 24px;
+    }
+
+    &__item {
+      height: auto;
+      aspect-ratio: 2 / 1;
+    }
+  }
+
+  .resort-info {
+
+    &__title {
+      font-size: 20px;
+    }
+
+    &__banner {
+      padding: 30px;
+    }
+
+    &__text {
+      font-size: 14px;
+    }
+  }
+
+  .resort-description {
+
+    &__grid {
+      gap: 24px;
+    }
+
+    &__image {
+      height: auto;
+      aspect-ratio: 560 / 650;
+    }
+
+    &__text {
+      font-size: 14px;
+    }
+
+    &__email {
+      font-size: 32px;
+    }
+  }
+}
+
+
+/* ==========================
+   MOBILE VERSION
+   MAX WIDTH: 576PX
+========================== */
+
+@media (max-width: 576px) {
+
+  .resort-body {
+
+    .header .mobile-menu {
+      display: inline-flex;
+    }
+
+    .header.is-open .header__nav {
+      display: block;
+    }
+  }
+
+  .resort-page {
+
+    .container {
+      max-width: 576px;
+      width: 100%;
+      padding: 0 25px;
+    }
+  }
+
+
+  /* HERO MOBILE */
+
+  .resort-hero {
+    margin-bottom: 44px;
+
+    &__banner {
+      min-height: 350px;
+      padding: 24px 58px 24px 20px;
+
+      display: flex;
+      align-items: flex-end;
+
+      border-radius: 20px;
+      background-position: 62% center;
+
+      background-image:url(../images/asosiy1.jpg)
+        linear-gradient(
+          0deg,
+          rgba(18, 34, 47, 0.7) 0%,
+          rgba(18, 34, 47, 0.08) 85%
+        ),
+        url("../images/asosiy1.jpg");
+    }
+
+    &__content {
+      width: 100%;
+      max-width: 280px;
+    }
+
+    &__title {
+      margin-bottom: 20px;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    &__text {
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+  }
+
+
+  /* WIDGET MOBILE */
+
+  .resort-widget {
+    width: 64px;
+    top: 22px;
+    right: -12px;
+    transform: none;
+
+    padding: 14px 9px;
+    border-radius: 16px;
+
+    &__toggle {
+      display: none;
+    }
+
+    &__list {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 12px;
+    }
+
+    &__link {
+      display: flex;
+      justify-content: center;
+
+      img {
+        width: 27px;
+        height: 27px;
+      }
+
+      span {
+        display: none;
+      }
+    }
+
+    &__weather {
+      padding-top: 10px;
+    }
+
+    &__date {
+      font-size: 9px;
+      text-align: center;
+
+      span {
+        display: none;
+      }
+    }
+
+    &__temp {
+      align-items: center;
+      font-size: 10px;
+
+      img {
+        width: 28px;
+        height: 28px;
+      }
+    }
+
+    &.is-collapsed {
+      width: 64px;
+    }
+  }
+
+
+  /* GALLERY MOBILE */
+
+  .resort-gallery {
+    margin-bottom: 44px;
+
+    .container {
+      padding: 0;
+    }
+
+    &__track {
+      position: relative;
+      display: flex;
+      gap: 22px;
+
+      width: 100%;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    &__item {
+      flex: 0 0 calc((100% - 22px) / 2);
+      min-width: 0;
+      height: 155px;
+      border-radius: 10px;
+      scroll-snap-align: start;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      &--extra {
+        display: block;
+      }
+    }
+
+    &__dots {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    &__dot {
+      width: 16px;
+      height: 16px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background-color: #d9d9d9;
+      cursor: pointer;
+
+      &--active {
+        background-color: #0099d4;
+      }
+    }
+  }
+
+
+  /* INFORMATION MOBILE */
+
+  .resort-info {
+    margin-bottom: 64px;
+
+    &__title {
+      max-width: 100%;
+      margin-bottom: 22px;
+
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: #0099d4;
+    }
+
+    &__banner {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+
+      min-height: 460px;
+      padding: 44px 22px 165px;
+
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    &__illustration {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+
+      width: 100%;
+      height: 175px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: right bottom;
+      }
+    }
+
+    &__text {
+      position: relative;
+      z-index: 1;
+
+      width: 100%;
+      max-width: 100%;
+
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+  }
+
+
+  /* DESCRIPTION MOBILE */
+
+  .resort-description {
+    margin-bottom: 36px;
+
+    &__grid {
+      display: flex;
+      flex-direction: column;
+      gap: 38px;
+    }
+
+    &__figure {
+      width: 100%;
+    }
+
+    &__image {
+      display: block;
+
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+
+      border-radius: 16px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    &__text {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.45;
+      color: #4a4a4a;
+    }
+
+    &__email {
+      margin-top: 42px;
+
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #0099d4;
+
+      a {
+        display: inline-block;
+        color: inherit;
+        overflow-wrap: anywhere;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+    }
+  }
+
+
+  /* SOCIALS MOBILE */
+
+  .resort-page .socials {
+    padding: 24px 0 30px;
+
+    &__container {
+      gap: 6px;
+    }
+
+    &__link {
+      width: 44px;
+      height: 44px;
+    }
+
+    &__icon {
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
+
+/* SMALL PHONES */
+
+@media (max-width: 360px) {
+
+  .resort-hero {
+
+    &__banner {
+      padding-left: 16px;
+      padding-right: 54px;
+    }
+
+    &__title {
+      font-size: 22px;
+    }
+
+    &__text {
+      font-size: 13px;
+    }
+  }
+
+  .resort-info {
+
+    &__text {
+      font-size: 14px;
+    }
+  }
+
+  .resort-description {
+
+    &__email {
+      font-size: 26px;
+    }
+  }
+}

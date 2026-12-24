@@ -1,0 +1,80 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.footer {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 56px;
+  padding-block: 28px 40px;
+  background: $footer-bg;
+  font-size: 12px;
+  overflow: hidden;
+
+  // Ichki konteyner: markazda, 1306px
+  &__inner {
+    width: 100%;
+    max-width: $container-footer;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  // Yuqori qator: chapda logo, o'ngda telefonlar
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    margin-bottom: 32px;
+  }
+
+  &__logo { flex: none; display: block; }
+
+  &__phones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px 20px;
+    color: $muted;
+
+    a { color: $text; }
+  }
+
+  // Asosiy qator: 3 ro'yxat + Режим работы + Контакты
+  &__cols {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 32px 24px;
+  }
+
+  &__col {
+    flex: 0 1 auto;
+    overflow-wrap: break-word;
+    word-break: break-word;
+
+    h4 { font-size: 12px; margin-bottom: 10px; }
+    li + li { margin-top: 8px; }
+    a { font-weight: 500; &:hover { color: $blue; } }
+    p { color: $muted; font-size: 11px; line-height: 1.5; }
+  }
+
+  // Kontaktlar matni uzun: qisilishi va o'ralishi mumkin
+  &__col--contacts { flex: 0 1 260px; }
+
+  address { font-style: normal; }
+
+  @include down($bp-md) {
+    &__top { flex-direction: column; align-items: flex-start; }
+    &__phones { justify-content: flex-start; }
+    &__col { flex: 1 1 40%; }
+    &__col--contacts { flex: 1 1 100%; }
+  }
+
+  @include down($bp-sm) {
+    &__col { flex: 1 1 100%; }
+  }
+}

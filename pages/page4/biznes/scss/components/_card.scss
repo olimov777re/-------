@@ -1,0 +1,42 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// Rasm ustiga matn qo'yiladigan karta
+.card {
+  position: relative;
+  display: block;
+  border-radius: $radius;
+  overflow: hidden;
+  color: $white;
+  background: #ccc;
+
+  &__img { @include cover-img; transition: transform .4s; }
+  &:hover &__img { transform: scale(1.03); }
+
+  &__body {
+    position: absolute;
+    inset: 0;
+    padding: 28px 24px;
+  }
+
+  h3 { font-size: 22px; font-weight: 800; }
+  p { margin-top: 10px; font-size: 12px; font-weight: 500; max-width: 260px; }
+
+  // Matn o'qilishi uchun yengil qoplama
+  &--shade::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 60, 140, .55), transparent 65%);
+    pointer-events: none;
+  }
+  &--shade .card__body { z-index: 1; }
+
+  // Faqat rasm (afisha)
+  &--poster { height: 240px; }
+  &--poster .card__img { height: 100%; }
+
+  &--promo { height: 240px; }
+  &--news { height: 190px; border-radius: $radius; }
+  &--news h3 { font-size: 16px; text-shadow: 0 1px 6px rgba(0, 0, 0, .35); }
+}

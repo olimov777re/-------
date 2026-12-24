@@ -1,0 +1,16 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.btn {
+  @include flex-center;
+  height: 30px;
+  padding-inline: 28px;
+  border-radius: 4px;
+  background: $blue;
+  color: $white;
+  font-size: 10px;
+  font-weight: 500;
+  transition: background .2s;
+
+  &:hover { background: $blue-dark; }
+}

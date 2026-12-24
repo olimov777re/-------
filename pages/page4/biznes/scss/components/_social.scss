@@ -1,0 +1,22 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 36px;
+
+  a {
+    @include flex-center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: $blue;
+    transition: background .2s;
+
+    &:hover { background: $blue-dark; }
+  }
+
+  img { width: 14px; height: 14px; }
+}

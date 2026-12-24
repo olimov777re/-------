@@ -1,0 +1,43 @@
+@use "sass:math";
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// Rasm o'rni. Ishlatish:
+// <figure class="img-placeholder img-placeholder--scheme" data-size="660 × 669"></figure>
+// Rasm qo'yganda <figure> ni <img> ga almashtiring (yoki ichiga <img> soling).
+.img-placeholder {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $placeholder;
+  color: $placeholder-text;
+  font-size: 14px;
+  font-weight: 500;
+  overflow: hidden;
+
+  &::before { content: attr(data-size); }
+  > img { position: absolute; inset: 0; @include cover-img; }
+}
+
+@mixin ph($w, $h) {
+  width: #{$w}px;
+  height: #{$h}px;
+  max-width: 100%;
+
+  @media (max-width: #{$w + 40}px) {
+    height: auto;
+    aspect-ratio: #{$w} / #{$h};
+  }
+}
+
+// ---- O'lchamlar (Figma bo'yicha) ----
+.img-placeholder--logo   { @include ph(150, 52); border-radius: 8px; }
+.img-placeholder--scheme { @include ph(660, 669); border-radius: $radius; border: 3px solid $blue; }
+.img-placeholder--lift   { @include ph(372, 284); border-radius: $radius; border: 2px solid $blue; }
+.img-placeholder--hero,
+.img-placeholder--banner { border-radius: 0; }
+
+// Logotip: kesilmasin, fon bo'lmasin
+.img-placeholder--logo { background: transparent; }
+.img-placeholder--logo > img { object-fit: contain; }

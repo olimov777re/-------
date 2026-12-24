@@ -1,0 +1,43 @@
+@use "../abstracts/variables" as *;
+
+// 100vw ISHLATILMAYDI: u vertikal scrollbar kengligini qo'shib yuboradi
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: $font;
+  font-size: 14px;
+  line-height: 1.4;
+  color: $text;
+  background: $white;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+
+  // Sticky footer
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 100%;
+}
+
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.15; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

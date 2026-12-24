@@ -1,0 +1,144 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.page-title { font-size: 36px; color: $blue; margin-bottom: 28px; }
+
+.link-title {
+  font-size: 28px;
+  color: $blue;
+  text-decoration: underline;
+  margin-bottom: 18px;
+}
+
+// 2 ustunli asosiy blok: chapda ro'yxat, o'ngda sxema
+.routes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 660px;
+  gap: 60px;
+  align-items: stretch;
+
+  &__left { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; }
+  &__right { display: flex; flex-direction: column; gap: 28px; }
+
+  @include down($bp-xl) { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+
+  > * { min-width: 0; }
+}
+
+// Sxema ustidagi sarlavha
+.scheme { position: relative; }
+.scheme figcaption {
+  position: absolute;
+  z-index: 1;
+  top: 14px;
+  left: 18px;
+  font-size: 14px;
+  font-weight: 800;
+  color: $blue;
+}
+
+// Trassalar tavsifi
+.descriptions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 660px;
+  gap: 60px;
+  margin-top: 48px;
+
+  @include down($bp-xl) { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+
+  &__list { display: flex; flex-direction: column; gap: 22px; }
+  &__list li { font-size: 13px; line-height: 1.5; color: $text-dark; }
+  &__list h3 { font-size: 14px; color: $blue; margin-bottom: 4px; }
+}
+
+.descriptions--reverse {
+  grid-template-columns: 660px minmax(0, 1fr);
+  align-items: start;
+  @include down($bp-xl) { grid-template-columns: minmax(0, 1fr); }
+}
+
+.boxes { display: flex; flex-direction: column; gap: 20px; }
+
+.box {
+  padding: 18px 20px;
+  border: 1px solid $blue;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: $text-dark;
+
+  h3 { color: $blue; font-size: 16px; margin-bottom: 8px; }
+  a { color: $blue; text-decoration: underline; }
+}
+
+// "Подъемники" va "Правила" bloki: 1156px, o'ngga tekislangan
+.lower {
+  width: 1156px;
+  max-width: 100%;
+  margin-left: auto;
+
+  @include down($bp-xl) { margin-inline: auto; }
+}
+
+.lifts-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 190px;
+  padding: 36px 50px;
+  border-radius: 30px;
+  background: $blue;
+  color: $white;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow: hidden;
+
+  // Banner foni: tog'lar (faqat ochiq rang)
+  .img-placeholder { position: absolute; inset: 0; background: rgba(255, 255, 255, .12); color: rgba(255, 255, 255, .7); }
+  p { position: relative; z-index: 1; max-width: 640px; }
+}
+
+.lift-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 372px);
+  gap: 20px;
+  margin-top: 24px;
+
+  @include down($bp-xl) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @include down($bp-md) { grid-template-columns: minmax(0, 1fr); }
+
+  .img-placeholder { width: 100%; height: auto; aspect-ratio: 372 / 284; }
+}
+
+.rules {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  @include down($bp-md) { grid-template-columns: 1fr; }
+}
+
+.rules-block { margin-top: 36px; }
+
+.btn--lg {
+  height: 58px;
+  padding-inline: 20px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.btn--md { height: 46px; border-radius: 8px; font-size: 13px; }
+
+.social--lg {
+  gap: 4px;
+  margin-top: 28px;
+  margin-bottom: 40px;
+
+  a { width: 60px; height: 60px; }
+  img { width: 34px; height: 34px; }
+}
+
+.descriptions__list { list-style: none; }
+.lifts-banner .img-placeholder { justify-content: flex-end; padding-right: 24px; }

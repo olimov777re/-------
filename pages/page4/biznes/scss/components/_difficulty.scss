@@ -1,0 +1,75 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.difficulty {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  h3 { font-size: 16px; color: $blue; text-decoration: underline; }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+
+  &__item {
+    @include flex-center;
+    flex-direction: column;
+    gap: 6px;
+    height: 56px;
+    border-radius: 8px;
+    color: $white;
+    font-size: 11px;
+    font-weight: 500;
+
+    // chiziq ikonka
+    &::before {
+      content: "";
+      width: 46px;
+      height: 6px;
+      border-radius: 3px;
+      border: 1px solid $white;
+    }
+
+    &--easy { background: $purple; }
+    &--mid { background: $blue; }
+    &--hard { background: $red; }
+    &--tube { background: $blue; }
+  }
+}
+
+.status-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  li {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 16px;
+    align-items: center;
+    font-size: 12px;
+    line-height: 1.35;
+    color: $text-dark;
+  }
+
+  &__mark {
+    @include flex-center;
+    height: 36px;
+    border-radius: 8px;
+    background: $blue;
+    color: $white;
+    font-weight: 600;
+
+    &--close { background: $gray; }
+    &--part { background: $yellow; }
+  }
+}
+
+.downloads {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}

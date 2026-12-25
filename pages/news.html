@@ -1,0 +1,673 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Новости — Евразия</title>
+  <link rel="shortcut icon" href="../images/fav.jpg" type="image/x-icon">
+
+  <link rel="shortcut icon" href="../images/fav.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body class="home-page news-body">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__container">
+
+      <a href="../index.html" class="logo header__logo">
+        <img src="../images/Group 5729.png"
+             alt="ЦАО Евразия" class="logo__img">
+      </a>
+
+      <button class="mobile-menu"
+              type="button"
+              aria-label="Меню"
+              aria-expanded="false"
+              onclick="this.setAttribute('aria-expanded', this.closest('.header').classList.toggle('is-open'))">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__right">
+
+        <div class="header__top">
+
+          <a href="#" class="header__route">
+            Схема проезда
+          </a>
+
+          <a href="tel:+79227288288" class="header__phone">
+            <span class="header__icon">📞</span> +79227288288
+          </a>
+
+          <a href="tel:+73513790979" class="header__phone">
+            <span class="header__icon">📞</span> +73513790979
+          </a>
+
+        </div>
+
+        <nav class="nav header__nav">
+
+          <ul class="nav__list">
+
+            <li class="nav__item">
+              <a href="./about.html" class="nav__link">Курорт</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#" class="nav__link">Проживание</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#" class="nav__link">Услуги и тарифы</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#" class="nav__link">Афиша</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="./page4/main.html" class="nav__link">Для бизнеса</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#" class="nav__link">Купить онлайн</a>
+            </li>
+
+          </ul>
+
+        </nav>
+      </div>
+
+    </div>
+  </header>
+
+
+  <main class="news-page">
+
+    <!-- HERO -->
+    <section class="news-hero">
+
+      <div class="container">
+
+        <div class="news-hero__banner">
+
+          <h1 class="news-hero__title">
+            Новости
+          </h1>
+
+
+          <!-- HERO WIDGET -->
+          <aside class="resort-widget">
+
+            <button class="resort-widget__toggle"
+                    type="button"
+                    aria-expanded="true"
+                    onclick="
+                      const collapsed = this.closest('.resort-widget').classList.toggle('is-collapsed');
+                      this.setAttribute('aria-expanded', !collapsed);
+                      this.textContent = collapsed ? '‹' : '› Свернуть';
+                    ">
+              › Свернуть
+            </button>
+
+            <nav aria-label="Быстрые ссылки">
+
+              <ul class="resort-widget__list">
+
+                <li>
+                  <a href="#" class="resort-widget__link"
+                     aria-label="Веб-камеры">
+                    <img src="../images/camera.png" alt="">
+                    <span>Веб-камеры</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="./trassy.html"
+                     class="resort-widget__link"
+                     aria-label="Канатные дороги">
+                    <img src="../images/kanat.png" alt="">
+                    <span>Канатные дороги</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="resort-widget__link"
+                     aria-label="Билеты">
+                    <img src="../images/ticket.png" alt="">
+                    <span>Билеты</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="resort-widget__link"
+                     aria-label="Карта">
+                    <img src="../images/nav.png" alt="">
+                    <span>Карта</span>
+                  </a>
+                </li>
+
+              </ul>
+
+            </nav>
+
+            <div class="resort-widget__weather">
+
+              <p class="resort-widget__date">
+                Сегодня<span>, sunday 15 января</span>
+              </p>
+
+              <div class="resort-widget__temp">
+                <img src="../images/sun.png" alt="Солнечно">
+                <span>-10</span>
+              </div>
+
+            </div>
+
+          </aside>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- NEWS LIST -->
+    <section class="news-list" aria-label="Последние новости">
+
+      <div class="container">
+
+        <div class="news-list__grid">
+
+
+          <!-- NEWS 1 -->
+          <article class="news-card">
+
+            <img src="../images/p1i1.jpg"
+                 alt="Горнолыжные соревнования"
+                 class="news-card__image">
+
+            <div class="news-card__content">
+
+              <time class="news-card__date" datetime="2023-01-29">
+                29 Января 2023
+              </time>
+
+              <div class="news-card__heading">
+
+                <h2 class="news-card__title">
+                  В ЦАО "Евразия" состоялось Первенство
+                  Челябинской области и УрФО по горнолыжному
+                  спорту сезона 2022-2023
+                </h2>
+
+                <span class="news-card__arrow" aria-hidden="true">
+                  ↗
+                </span>
+
+              </div>
+
+              <p class="news-card__text">
+                В период с 23 по 28 января 2023 года в городе
+                Куса (Челябинская область) в ЦАО «Евразия»
+                состоялось Первенство Уральского Федерального
+                округа и Первенство Челябинской области по
+                горнолыжному спорту в дисциплинах слалом
+                и слалом-гигант.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEWS 2 -->
+          <article class="news-card">
+
+            <img src="../images/p1i2.jpg"
+                 alt="Отдых в горах"
+                 class="news-card__image">
+
+            <div class="news-card__content">
+
+              <time class="news-card__date" datetime="2023-01-18">
+                18 Января 2023
+              </time>
+
+              <div class="news-card__heading">
+
+                <h2 class="news-card__title">
+                  В ЦАО "Евразия" состоялось Первенство
+                  России по сноуборду в дисциплине Big-Air
+                </h2>
+
+                <span class="news-card__arrow" aria-hidden="true">
+                  ↗
+                </span>
+
+              </div>
+
+              <p class="news-card__text">
+                С 12 по 16 января 2023 в ЦАО "Евразия"
+                успешно состоялось Первенство России
+                по сноуборду в дисциплине Big-Air. Данное
+                мероприятие проводилось в Кусе впервые,
+                а подготовка к этому мероприятию началась
+                еще в июле. Несмотря на вызов природы,
+                мероприятие смогли провести на высоком уровне.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEWS 3 -->
+          <article class="news-card">
+
+            <img src="../images/p1i3.jpg"
+                 alt="Сноубордист в горнолыжной маске"
+                 class="news-card__image">
+
+            <div class="news-card__content">
+
+              <time class="news-card__date" datetime="2023-01-17">
+                17 Января 2023
+              </time>
+
+              <div class="news-card__heading">
+
+                <h2 class="news-card__title">
+                  Всероссийские соревнования и Первенство
+                  города Куса по сноуборду в дисциплинах
+                  PSL и PGS в ЦАО "Евразия" 8-11 февраля 2023
+                </h2>
+
+                <span class="news-card__arrow" aria-hidden="true">
+                  ↗
+                </span>
+
+              </div>
+
+              <p class="news-card__text">
+                Региональное отделение Челябинской области
+                «Федерация сноуборда России» и Центр активного
+                отдыха «Евразия» приглашают Вас принять участие
+                во Всероссийских соревнованиях и Первенстве
+                города Куса по сноуборду в дисциплинах:
+                PGS и PSL.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEWS 4 -->
+          <article class="news-card">
+
+            <img src="../images/p1i4.jpg"
+                 alt="Зимний отдых в горах"
+                 class="news-card__image">
+
+            <div class="news-card__content">
+
+              <time class="news-card__date" datetime="2023-01-17">
+                17 Января 2023
+              </time>
+
+              <div class="news-card__heading">
+
+                <h2 class="news-card__title">
+                  В ЦАО "Евразия" состоится Чемпионат
+                  и Первенство Челябинской области
+                  по горнолыжному спорту
+                </h2>
+
+                <span class="news-card__arrow" aria-hidden="true">
+                  ↗
+                </span>
+
+              </div>
+
+              <p class="news-card__text">
+                С 23 января по 28 января 2023 года, на
+                территории ЦАО "Евразия" состоится Чемпионат
+                и Первенство Челябинской области по
+                горнолыжному спорту.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEWS 5 -->
+          <article class="news-card">
+
+            <img src="../images/p1i5.jpg"
+                 alt="Кубок Уральских гор"
+                 class="news-card__image">
+
+            <div class="news-card__content">
+
+              <time class="news-card__date" datetime="2023-01-16">
+                16 Января 2023
+              </time>
+
+              <div class="news-card__heading">
+
+                <h2 class="news-card__title">
+                  "Кубок Уральских гор 2023"
+                  в ЦАО "Евразия"
+                </h2>
+
+                <span class="news-card__arrow" aria-hidden="true">
+                  ↗
+                </span>
+
+              </div>
+
+              <p class="news-card__text">
+                С 17 по 20 января на территории ЦАО
+                "Евразия" состоится Кубок Уральских гор
+                по горнолыжному спорту среди следующих
+                возрастных категорий:
+              </p>
+
+              <ul class="news-card__categories">
+                <li>- юноши, девушки 2007 – 2008г.р.</li>
+                <li>- мальчики, девочки 2009 – 2010г.р.,</li>
+                <li>- мальчики, девочки 2011-2012 г.р.</li>
+              </ul>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEWS 6 -->
+          <article class="news-card">
+
+            <img src="../images/p6i6.jpg"
+                 alt="Группа сноубордистов на склоне"
+                 class="news-card__image">
+
+            <div class="news-card__content">
+
+              <time class="news-card__date" datetime="2022-12-28">
+                28 Декабря 2022
+              </time>
+
+              <div class="news-card__heading">
+
+                <h2 class="news-card__title">
+                  30 декабря открытие 2 склона!
+                  Какие еще трассы будут работать
+                  с 30 декабря?
+                </h2>
+
+                <span class="news-card__arrow" aria-hidden="true">
+                  ↗
+                </span>
+
+              </div>
+
+              <p class="news-card__text">
+                30 декабря в ЦАО "Евразия" состоится
+                тестовое открытие 2 склона. К новогодним
+                праздникам уже подготовлено 5 больших
+                склонов и учебная трасса, а также
+                тюбинговая горка.
+              </p>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+
+        <!-- PAGINATION -->
+        <nav class="news-pagination" aria-label="Страницы новостей">
+
+          <button type="button"
+                  class="news-pagination__direction"
+                  disabled>
+            <span class="news-pagination__arrow">←</span>
+            Назад
+          </button>
+
+          <ul class="news-pagination__list">
+
+            <li>
+              <span class="news-pagination__number news-pagination__number--active"
+                    aria-current="page">1</span>
+            </li>
+
+            <li>
+              <button type="button" class="news-pagination__number" disabled>2</button>
+            </li>
+
+            <li>
+              <button type="button" class="news-pagination__number" disabled>3</button>
+            </li>
+
+            <li class="news-pagination__dots">
+              ...
+            </li>
+
+            <li class="news-pagination__desktop">
+              <button type="button" class="news-pagination__number" disabled>8</button>
+            </li>
+
+            <li class="news-pagination__desktop">
+              <button type="button" class="news-pagination__number" disabled>9</button>
+            </li>
+
+            <li class="news-pagination__desktop">
+              <button type="button" class="news-pagination__number" disabled>10</button>
+            </li>
+
+          </ul>
+
+          <button type="button"
+                  class="news-pagination__direction"
+                  disabled>
+            Далее
+            <span class="news-pagination__arrow">→</span>
+          </button>
+
+        </nav>
+
+      </div>
+
+    </section>
+
+
+    <!-- SOCIALS -->
+    <section class="socials" aria-label="Социальные сети">
+
+      <nav class="container socials__container">
+
+        <a href="#" class="socials__link" aria-label="VKontakte">
+          <img src="../images/Group 26.png"
+               alt="VKontakte" class="socials__icon">
+        </a>
+
+        <a href="#" class="socials__link" aria-label="YouTube">
+          <img src="../images/Group 25.png"
+               alt="YouTube" class="socials__icon">
+        </a>
+
+        <a href="#" class="socials__link" aria-label="Dzen">
+          <img src="../images/Group 24.png"
+               alt="Dzen" class="socials__icon">
+        </a>
+
+      </nav>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer__top">
+
+        <a href="../index.html" class="logo footer__logo">
+          <img src="../images/Group 5729.png"
+               alt="ЦАО Евразия"
+               class="logo__img">
+        </a>
+
+        <div class="footer__contacts-top">
+
+          <a href="#" class="footer__route">
+            Схема проезда
+          </a>
+
+          <a href="tel:+79227288288" class="footer__phone">
+            📞 +79227288288
+          </a>
+
+          <a href="tel:+73513790979" class="footer__phone">
+            📞 +73513790979
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="footer__bottom">
+
+        <ul class="footer__list">
+
+          <li class="footer__item">
+            <a href="#" class="footer__link footer__link--bold">Услуги</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="./trassy.html" class="footer__link footer__link--bold">Трассы</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link footer__link--bold">Кафе</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link footer__link--bold">Гостиница</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="./about.html" class="footer__link footer__link--bold">О комплексе</a>
+          </li>
+
+        </ul>
+
+
+        <ul class="footer__list">
+
+          <li class="footer__item">
+            <a href="./news.html" class="footer__link">Новости</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Тарифы</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Прокат</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="./turdiscount.html" class="footer__link">Акции и туры</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Цены на услуги</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Схема проезда</a>
+          </li>
+
+        </ul>
+
+
+        <ul class="footer__list">
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Туры</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Проживание</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Забронировать номер</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Детям</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Акции</a>
+          </li>
+
+          <li class="footer__item">
+            <a href="#" class="footer__link">Веб-камеры</a>
+          </li>
+
+        </ul>
+
+
+        <div class="footer__info">
+
+          <h4 class="footer__heading">Режим работы:</h4>
+
+          <p class="footer__schedule">Пн-пт: 10.00-21.00</p>
+          <p class="footer__schedule">Сб-вс 9.00-21.00</p>
+
+        </div>
+
+
+        <div class="footer__info footer__info--address">
+
+          <h4 class="footer__heading">Контакты</h4>
+
+          <p class="footer__address">
+            Всесезонный центр спорта и отдыха - находится
+            в рекреационной зоне на границе с заповедниками
+            «Таганай» и «Зюраткуль» всего в 30 минутах езды
+            от Златоуста, и в 1,5 часах от Челябинска.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
